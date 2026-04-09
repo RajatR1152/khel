@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body{
+    background-color: white;
+}
+
+.hero-bg{
+    background-image: url('../app/assets/imgs/hero.jpeg');
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-out;
+}
